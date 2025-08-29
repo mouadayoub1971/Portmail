@@ -1,0 +1,114 @@
+{
+ "healthTips": [
+  {
+   "id": "tip-001",
+   "title": "Hydratation quotidienne",
+   "content": "Buvez au moins 1,5 litre d'eau par jour pour maintenir une bonne hydratation et favoriser l'élimination des toxines.",
+   "category": "nutrition",
+   "priority": "high",
+   "date": "2025-08-29"
+  },
+  {
+   "id": "tip-002",
+   "title": "Sommeil réparateur",
+   "content": "Dormez 7 à 8 heures par nuit dans un environnement calme et sombre pour optimiser votre récupération.",
+   "category": "sommeil",
+   "priority": "high",
+   "date": "2025-08-28"
+  },
+  {
+   "id": "tip-003",
+   "title": "Activité physique régulière",
+   "content": "Pratiquez au moins 30 minutes d'activité physique modérée, 5 fois par semaine.",
+   "category": "activite",
+   "priority": "medium",
+   "date": "2025-08-27"
+  }
+ ],
+ "recommendations": [
+  {
+   "id": "rec-001",
+   "title": "Alimentation équilibrée",
+   "description": "Adoptez une alimentation riche en fruits, légumes et céréales complètes pour maintenir votre santé cardiovasculaire.",
+   "category": "nutrition",
+   "priority": "high",
+   "tips": [
+    "Consommez 5 portions de fruits et légumes par jour",
+    "Privilégiez les céréales complètes",
+    "Limitez les graisses saturées",
+    "Réduisez votre consommation de sel"
+   ],
+   "personalizedFor": "Hypertension artérielle"
+  },
+  {
+   "id": "rec-002",
+   "title": "Hygiène du sommeil",
+   "description": "Améliorez la qualité de votre sommeil pour optimiser votre récupération et réduire le stress.",
+   "category": "sommeil",
+   "priority": "medium",
+   "tips": [
+    "Couchez-vous et levez-vous à heures fixes",
+    "Évitez les écrans 1h avant le coucher",
+    "Créez un environnement propice au sommeil",
+    "Limitez la caféine après 16h"
+   ],
+   "personalizedFor": "Amélioration du bien-être général"
+  },
+  {
+   "id": "rec-003",
+   "title": "Exercices cardiovasculaires",
+   "description": "Renforcez votre système cardiovasculaire avec des exercices adaptés à votre condition.",
+   "category": "activite",
+   "priority": "high",
+   "tips": [
+    "Marche rapide 30 min/jour",
+    "Montez les escaliers plutôt que l'ascenseur",
+    "Pratiquez la natation 2 fois par semaine",
+    "Faites du vélo pour vos déplacements courts"
+   ],
+   "personalizedFor": "Hypertension artérielle"
+  },
+  {
+   "id": "rec-004",
+   "title": "Gestion du stress",
+   "description": "Apprenez à gérer votre stress quotidien pour améliorer votre bien-être mental et physique.",
+   "category": "sommeil",
+   "priority": "medium",
+   "tips": [
+    "Pratiquez la méditation 10 min/jour",
+    "Essayez des techniques de respiration profonde",
+    "Planifiez des moments de détente",
+    "Pratiquez une activité créative"
+   ],
+   "personalizedFor": "Amélioration du bien-être général"
+  },
+  {
+   "id": "rec-005",
+   "title": "Nutrition anti-inflammatoire",
+   "description": "Adoptez une alimentation qui réduit l'inflammation pour soutenir votre santé globale.",
+   "category": "nutrition",
+   "priority": "medium",
+   "tips": [
+    "Consommez des poissons gras (saumon, maquereau)",
+    "Ajoutez des épices anti-inflammatoires (curcuma, gingembre)",
+    "Privilégiez les huiles riches en oméga-3",
+    "Limitez les aliments ultra-transformés"
+   ],
+   "personalizedFor": "Prévention des maladies cardiovasculaires"
+  },
+  {
+   "id": "rec-006",
+   "title": "Renforcement musculaire",
+   "description": "Maintenez votre masse musculaire et votre densité osseuse avec des exercices de résistance.",
+   "category": "activite",
+   "priority": "medium",
+   "tips": [
+    "Exercices avec poids 2-3 fois par semaine",
+    "Travaillez tous les groupes musculaires",
+    "Commencez progressivement",
+    "Intégrez des exercices d'équilibre"
+   ],
+   "personalizedFor": "Prévention de l'ostéoporose"
+  }
+ ]
+}

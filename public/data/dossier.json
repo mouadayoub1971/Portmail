@@ -1,0 +1,88 @@
+{
+  "patientId": "patient-001",
+  "antecedents": [
+    {
+      "type": "medical",
+      "description": "Hypertension artérielle légère",
+      "dateDebut": "2020-03-15",
+      "status": "actif",
+      "medecin": "Dr. Jean Moreau"
+    },
+    {
+      "type": "chirurgical",
+      "description": "Appendicectomie",
+      "dateDebut": "2010-08-22",
+      "status": "resolu",
+      "medecin": "Dr. Chirurgie Générale"
+    },
+    {
+      "type": "familial",
+      "description": "Diabète type 2 (père)",
+      "dateDebut": "inconnu",
+      "status": "surveillance",
+      "medecin": "Dr. Sophie Martin"
+    }
+  ],
+  "allergies": [
+    {
+      "substance": "Pénicilline",
+      "type": "médicament",
+      "reaction": "Éruption cutanée",
+      "severite": "modérée",
+      "dateDecouverte": "2015-05-10"
+    },
+    {
+      "substance": "Arachides",
+      "type": "alimentaire",
+      "reaction": "Gonflement, difficultés respiratoires",
+      "severite": "sévère",
+      "dateDecouverte": "2008-12-03"
+    }
+  ],
+  "currentTreatments": [
+    {
+      "id": "trait-001",
+      "name": "Lisinopril",
+      "dosage": "10mg",
+      "frequency": "1 fois par jour",
+      "startDate": "2020-03-15",
+      "prescribedBy": "Dr. Jean Moreau",
+      "indication": "Hypertension artérielle",
+      "notes": "À prendre le matin"
+    },
+    {
+      "id": "trait-002",
+      "name": "Vitamine D3",
+      "dosage": "1000 UI",
+      "frequency": "1 fois par jour",
+      "startDate": "2024-01-10",
+      "prescribedBy": "Dr. Sophie Martin",
+      "indication": "Carence en vitamine D",
+      "notes": "Cure de 3 mois, à renouveler si nécessaire"
+    }
+  ],
+  "vaccinations": [
+    {
+      "nom": "COVID-19",
+      "date": "2024-10-15",
+      "rappel": "2025-10-15",
+      "lieu": "Pharmacie du Centre"
+    },
+    {
+      "nom": "Grippe saisonnière",
+      "date": "2024-11-20",
+      "rappel": "2025-11-20",
+      "lieu": "Cabinet Dr. Martin"
+    },
+    {
+      "nom": "Tétanos-Diphtérie-Poliomyélite",
+      "date": "2023-03-10",
+      "rappel": "2033-03-10",
+      "lieu": "Centre de vaccination"
+    }
+  ],
+  "groupeSanguin": "A+",
+  "poidsActuel": "65 kg",
+  "tailleActuelle": "168 cm",
+  "imc": "23.0"
+}
