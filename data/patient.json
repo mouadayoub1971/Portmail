@@ -1,9 +1,9 @@
 {
  "id": "patient-001",
- "firstName": "Marie",
+ "firstName": "Sam",
  "lastName": "Dupont",
  "dateOfBirth": "1985-03-15",
- "email": "marie.dupont@email.fr",
+ "email": "Sam.dupont@email.fr",
  "phone": "06 12 34 56 78",
  "address": "123 Rue de la Santé, 75014 Paris",
  "medicalNumber": "1234567890123",

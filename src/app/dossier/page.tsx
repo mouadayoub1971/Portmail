@@ -56,16 +56,16 @@ export default function DossierPage() {
 
  if (loading) {
   return (
-   <div className="space-y-6">
+   <div className="space-y-6 animate-fade-in">
     <div className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-6">
      <div className="animate-pulse">
-      <div className="h-8 bg-gray-300 dark:bg-gray-600 rounded w-1/3 mb-4"></div>
-      <div className="h-4 bg-gray-300 dark:bg-gray-600 rounded w-2/3 mb-6"></div>
+      <div className="h-8 bg-gradient-to-r from-gray-300 via-gray-200 to-gray-300 dark:from-gray-600 dark:via-gray-500 dark:to-gray-600 rounded w-1/3 mb-4"></div>
+      <div className="h-4 bg-gradient-to-r from-gray-300 via-gray-200 to-gray-300 dark:from-gray-600 dark:via-gray-500 dark:to-gray-600 rounded w-2/3 mb-6"></div>
       <div className="space-y-4">
        {[1, 2, 3].map((i) => (
-        <div key={i} className="bg-gray-100 dark:bg-gray-700 rounded-lg p-4">
-         <div className="h-4 bg-gray-300 dark:bg-gray-600 rounded w-1/2 mb-2"></div>
-         <div className="h-3 bg-gray-300 dark:bg-gray-600 rounded w-3/4"></div>
+        <div key={i} className="bg-gray-100 dark:bg-gray-700 rounded-lg p-4 animate-pulse">
+         <div className="h-4 bg-gradient-to-r from-gray-300 via-gray-200 to-gray-300 dark:from-gray-600 dark:via-gray-500 dark:to-gray-600 rounded w-1/2 mb-2"></div>
+         <div className="h-3 bg-gradient-to-r from-gray-300 via-gray-200 to-gray-300 dark:from-gray-600 dark:via-gray-500 dark:to-gray-600 rounded w-3/4"></div>
         </div>
        ))}
       </div>

@@ -83,7 +83,7 @@ export default function HomePage() {
    {/* Quick Stats */}
    <div className="grid md:grid-cols-2 gap-6">
     {/* Next/Last Appointment */}
-    <div className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-6">
+    <div className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-6 hover-lift transition-all duration-300">
      <h2 className="text-xl font-semibold text-gray-900 dark:text-white mb-4 flex items-center">
       📅 {nextAppointment ? 'Prochain Rendez-vous' : 'Dernier Rendez-vous'}
      </h2>
@@ -130,7 +130,7 @@ export default function HomePage() {
     </div>
 
     {/* Health Tip */}
-    <div className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-6">
+    <div className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-6 hover-lift transition-all duration-300">
      <h2 className="text-xl font-semibold text-gray-900 dark:text-white mb-4 flex items-center">💡 Conseil du Jour</h2>
      {healthTip ? (
       <div className="space-y-3">
